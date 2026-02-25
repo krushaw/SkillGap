@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.DS_Store
+
+# HuggingFace cache
+.cache/
+**/.cache/
+
+# Large / generated artifacts
+*.pt
+*.pth
+*.ckpt
+*.bin
+
+# data exports (optional)
+skillgap_pairs.csv
