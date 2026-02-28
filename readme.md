@@ -6,6 +6,9 @@ Built using transformer embeddings, interpretable scoring, and an interactive we
 
 ---
 
+URL: https://skillgp.streamlit.app/
+
+---
 ## Features
 
 - Transformer-based matching using DistilBERT to predict resume–job alignment probability
