@@ -10,7 +10,6 @@ venv/
 **/.cache/
 
 # Large / generated artifacts
-*.pt
 *.pth
 *.ckpt
 *.bin
